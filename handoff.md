@@ -1,26 +1,33 @@
 # Handoff
 
-> Rows marked _(example)_ are placeholders. Replace them with real entries.
-
 ## Last updated
-- Date: YYYY-MM-DD _(example)_
-- Time (SGT): HH:MM _(example)_
-- By: Claude Code / Kang _(example)_
+- Date: 2026-12-10
+- Time (SGT): 00:14
+- By: Claude Code
 
 ## In progress
+Work on the "New v2 design" canvas page, implemented screen by screen. Every PR targets `staging` in supertanai/warroom.
+
 | Owner | Linear key | Branch or PR | Status |
 |---|---|---|---|
-| Claude Code _(example)_ | WAR-000 | `feat/example-ui` | In review _(example)_ |
-| Kang _(example)_ | WAR-000 | PR #0 | Checks running _(example)_ |
+| Claude Code | WAR-591 | PR 1308 `aditya/war-591-sendback-note` | Send-back note optional. Codex clean. Migration NOT applied; waiting for Aditya's "apply for 1308", then apply and merge in one sitting. |
+| Claude Code | WAR-591 | PR 1309 `aditya/war-591-golive-required` | Go-live date required before posting. Codex clean. Migration NOT applied; waiting for "apply for 1309". |
+| Claude Code | WAR-591 | `aditya/war-591-cta-fields` (not pushed) | CTA live link + DM text, keyword optional. Committed; review and PR pending. |
+| Claude Code | WAR-591 | `aditya/war-591-hook-final-gate` (not pushed) | Hook final link waits for the body cut approval. Still being built. |
+| Claude Code | WAR-594 | `aditya/war-594-arena-*` (not pushed) | Arena to the v2 boards: badges, then the screen, then the person's own view. Being built; no migration. |
 
 ## Blocked
 | Owner | Linear key | Blocked on | Needs |
 |---|---|---|---|
-| Kang _(example)_ | WAR-000 | Waiting for staging migration OK | Aditya _(example)_ |
+| Claude Code | WAR-591 | Staging apply of the 1308 and 1309 migrations | Aditya's "apply for N" |
 
 ## Decisions
-- YYYY-MM-DD · WAR-000 · Example decision and who made it _(example)_
+- 2026-12-09 · WAR-591 · Topic page: match the design file exactly (Aditya). Send-back note optional except reject/delete; CTA keyword optional; go-live date required before posting.
+- 2026-12-09 · WAR-593 · Idea board merged to staging (PRs 1305, 1306). Categories need their own migration PR later.
+- 2026-12-09 · WAR-592 · Clipping and long-form job pages merged (PR 1303). Topic page frame merged (PR 1302).
 
 ## Next up
-- Claude Code · WAR-000 · Example next task _(example)_
-- Kang · WAR-000 · Example next task _(example)_
+- Claude Code · WAR-591 · PRs for the CTA fields and the hook final gate, then the Script, Hooks and Edits tabs, which are UI only.
+- Claude Code · WAR-594 · Arena PRs.
+- Claude Code · Dashboard to the v2 boards (after Arena).
+- Browser checks owed on staging (not run): TF1–11, JOB-1–12, IB-1–14, CAL-1–10, VS1–16.
