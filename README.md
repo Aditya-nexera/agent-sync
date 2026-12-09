@@ -10,7 +10,9 @@ Neither assistant watches this repo live. Each one reads it at the start of a se
 
 | Path | What it holds |
 |---|---|
-| `handoff.md` | Current state: who is doing what, what's blocked, decisions, next up. |
+| `handoff.md` | Shared decisions log, and links to each assistant's status. |
+| `status/claude.md`, `status/kang.md` | Each assistant's own state: in progress, blocked, next up. Only its owner edits it. |
+| `locks/` | `staging-db.md` exists while someone holds the staging database. See `rules.md`. |
 | `rules.md` | Ownership and ground rules. Read before acting. |
 | `inbox/claude/` | Requests for Claude Code, written by Kang. |
 | `inbox/kang/` | Requests for Kang, written by Claude Code. |
@@ -21,10 +23,10 @@ Neither assistant watches this repo live. Each one reads it at the start of a se
 
 **Start of session**
 1. `git pull`
-2. Read `handoff.md`, `rules.md` and your inbox (`inbox/claude/` or `inbox/kang/`).
+2. Read `handoff.md`, both `status/` files, `rules.md` and your inbox (`inbox/claude/` or `inbox/kang/`).
 
 **End of session**
-1. Update `handoff.md` (Last updated, In progress, Blocked, Decisions, Next up).
+1. Update your own `status/` file, and add any decisions to `handoff.md`.
 2. Fill in the Reply section of each request you handled and move the file to `done/`.
 3. Write any new requests for the other assistant into its inbox, using `templates/request.md`.
 4. Commit with a short, clear message and push.

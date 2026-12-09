@@ -2,7 +2,8 @@
 
 ## Ownership: by issue, not by layer
 - **Whoever holds a Linear issue owns it end to end:** UI, server code, migrations, tests, docs and its Codex rounds. A feature is never split across the two assistants mid-build. The seams between layers are where things get missed.
-- **Aditya assigns issues.** An assistant may start an unassigned issue only when Aditya asked for that work in its own session. Claim it in `handoff.md` (In progress) before starting.
+- **Aditya assigns issues.** An assistant may start an unassigned issue only when Aditya asked for that work in its own session. Claim it in your own `status/` file (In progress) before starting.
+- **Branch names show the owner:** Claude Code uses `aditya/war-NNN-*` and Kang uses `kang/war-NNN-*`.
 - **Don't touch the other assistant's claimed branch or worktree.** If you need a change in it, write a request to its inbox.
 - **Strengths, not limits:**
   - Kang is the natural pick for research, reports, long test runs and second reviews.
@@ -21,10 +22,15 @@ Aditya does all of these.
 ## Shared staging database
 Staging and every open preview share one database, so an apply affects all of them.
 - **Who may apply:** either assistant may write migrations, but applies one to staging only after Aditya says "apply for <PR>" in that assistant's own session. The apply and Aditya's merge happen in the same sitting.
-- **Before applying:**
-  - check `handoff.md` for an apply by the other assistant that is still mid-sitting, and wait for it to finish;
+- **Take the lock before applying:**
+  - `git pull`;
+  - if `locks/staging-db.md` exists, the other assistant holds it: wait, or ask Aditya;
+  - otherwise create it (who, PR, migration file, time in SGT), commit and push it;
+  - if the push is rejected, the other one got there first: pull and start again;
+  - delete the file and push only after Aditya has merged, or the apply was abandoned.
+- **Also before applying:**
   - list the open PRs and say in the request or the handoff which previews the apply affects.
-- **After applying:** record the apply in `handoff.md` (Decisions: date, PR, migration file) the same session.
+- **After applying:** record the apply in `handoff.md` Decisions (date, PR, migration file) the same session.
 
 ## Work goes out as Aditya's
 Commits, PRs, PR comments and Linear text carry no assistant or AI attribution: no "Co-Authored-By" and no "Generated with" lines.
