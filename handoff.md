@@ -2,7 +2,7 @@
 
 ## Last updated
 - Date: 2026-12-10
-- Time (SGT): 00:14
+- Time (SGT): 00:28
 - By: Claude Code
 
 ## In progress
@@ -10,7 +10,6 @@ Work on the "New v2 design" canvas page, implemented screen by screen. Every PR 
 
 | Owner | Linear key | Branch or PR | Status |
 |---|---|---|---|
-| Claude Code | WAR-591 | PR 1308 `aditya/war-591-sendback-note` | Send-back note optional. Codex clean. Migration APPLIED on staging 10 Dec; waiting for Aditya's merge. |
 | Claude Code | WAR-591 | PR 1309 `aditya/war-591-golive-required` | Go-live date required before posting. Codex clean. Migration NOT applied; waiting for "apply for 1309". |
 | Claude Code | WAR-591 | `aditya/war-591-cta-fields` (not pushed) | CTA live link + DM text, keyword optional. Committed; review and PR pending. |
 | Claude Code | WAR-591 | `aditya/war-591-hook-final-gate` (not pushed) | Hook final link waits for the body cut approval. Still being built. |
@@ -19,10 +18,10 @@ Work on the "New v2 design" canvas page, implemented screen by screen. Every PR 
 ## Blocked
 | Owner | Linear key | Blocked on | Needs |
 |---|---|---|---|
-| Claude Code | WAR-591 | Merge of PR 1308 (applied); staging apply of PR 1309 | Aditya: merge 1308; "apply for 1309" |
+| Claude Code | WAR-591 | Staging apply of PR 1309 | Aditya's "apply for 1309" |
 
 ## Decisions
-- 2026-12-10 · WAR-591 · STAGING APPLY: `20261209105434_content_os_send_back_note_optional.sql` (PR 1308) applied to staging by Claude Code on Aditya's "apply for 1308" (rehearsed first). PR 1308 is to be merged in the same sitting.
+- 2026-12-10 · WAR-591 · STAGING APPLY: `20261209105434_content_os_send_back_note_optional.sql` (PR 1308) applied to staging by Claude Code on Aditya's "apply for 1308" (rehearsed first). PR 1308 merged the same sitting (82ec152b6).
 - 2026-12-10 · rules · Aditya: ownership is by issue, not by layer. rules.md rewritten by Claude Code at his request. The topic page server PRs (1308, 1309, CTA, hook gate) stay with Claude Code.
 - 2026-12-09 · WAR-591 · Topic page: match the design file exactly (Aditya). Send-back note optional except reject/delete; CTA keyword optional; go-live date required before posting.
 - 2026-12-09 · WAR-593 · Idea board merged to staging (PRs 1305, 1306). Categories need their own migration PR later.
