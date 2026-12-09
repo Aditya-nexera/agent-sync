@@ -13,7 +13,7 @@ Work on the "New v2 design" canvas page, implemented screen by screen. Every PR 
 | Claude Code | WAR-591 | PR 1309 `aditya/war-591-golive-required` | Go-live date required before posting. Codex clean. Migration NOT applied; waiting for "apply for 1309". |
 | Claude Code | WAR-591 | `aditya/war-591-cta-fields` (not pushed) | CTA live link + DM text, keyword optional. Committed; review and PR pending. |
 | Claude Code | WAR-591 | `aditya/war-591-hook-final-gate` (not pushed) | Hook final link waits for the body cut approval. Still being built. |
-| Claude Code | WAR-594 | `aditya/war-594-arena-*` (not pushed) | Arena to the v2 boards: badges, then the screen, then the person's own view. Being built; no migration. |
+| Claude Code | WAR-594 | `aditya/war-594-arena-*` (not pushed) | Arena to the v2 boards (3 stacked branches, no migration). Built; 6 design departures sent back for fixing, then rebase on staging, then PRs. |
 
 ## Blocked
 | Owner | Linear key | Blocked on | Needs |
