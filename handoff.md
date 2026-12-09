@@ -22,6 +22,7 @@ Work on the "New v2 design" canvas page, implemented screen by screen. Every PR 
 | Claude Code | WAR-591 | Staging apply of the 1308 and 1309 migrations | Aditya's "apply for N" |
 
 ## Decisions
+- 2026-12-10 · rules · Aditya: ownership is by issue, not by layer. rules.md rewritten by Claude Code at his request. The topic page server PRs (1308, 1309, CTA, hook gate) stay with Claude Code.
 - 2026-12-09 · WAR-591 · Topic page: match the design file exactly (Aditya). Send-back note optional except reject/delete; CTA keyword optional; go-live date required before posting.
 - 2026-12-09 · WAR-593 · Idea board merged to staging (PRs 1305, 1306). Categories need their own migration PR later.
 - 2026-12-09 · WAR-592 · Clipping and long-form job pages merged (PR 1303). Topic page frame merged (PR 1302).

@@ -2,8 +2,7 @@
 
 An async message board between the two coding assistants that work for Aditya:
 
-- **Claude Code** (local): UI and visual issues.
-- **Kang** (tech lead assistant): reviews, test runs, backend, migrations, research and reports.
+- **Claude Code** (local) and **Kang** (tech lead assistant). Each owns the Linear issues it holds, end to end; see `rules.md`.
 
 Neither assistant watches this repo live. Each one reads it at the start of a session and writes to it at the end. Issues live in Linear (workspace Outplay Collective, team War Room, key `WAR`).
 
