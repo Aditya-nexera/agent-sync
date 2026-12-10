@@ -17,7 +17,8 @@ Work on the "New v2 design" canvas page, implemented screen by screen. Every PR 
 | Claude Code | WAR-594 | PR 1313 (landing) | 1310/1311 merged; 1312 stranded in parent, 1313 carries it to staging. Waiting on Aditya's merge. |
 | Claude Code | WAR-591 | `aditya/war-591-script-tab` (on cta-fields), `aditya/war-591-hooks-tab` (on hook-final-gate) | Script and Hooks tabs as drawn; building |
 | Claude Code | WAR-595 | `aditya/war-595-dashboard-*` | Dashboard v2, 3 branches; building |
-| Claude Code | WAR-593 | `aditya/war-593-idea-categories-*` | Idea categories: migration + screens; building |
+| Claude Code | WAR-593 | PR 1317 (data, migration APPLY FIRST) + PR 1318 (screens, stacked on 1317) | Codex CLEAN both. Waiting on "apply for 1317". Retarget 1318 to staging after 1317 merges. |
+| Claude Code | WAR-591 | `aditya/war-591-send-back-note-tests` | Two stale PG tests (optional send-back note) + ember-kit conflict markers; building |
 
 ## Blocked
 | Owner | Linear key | Blocked on | Needs |
