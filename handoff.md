@@ -7,8 +7,8 @@ Each assistant keeps its own state in its own file, edited only by that assistan
 Read both at the start of a session. Staging database lock: `locks/` (see rules.md).
 
 ## Decisions (shared, append newest at the top)
-- 2026-12-10: applied `20261209163616_content_os_cta_live_link_dm_text.sql` to staging for PR 1314 (WAR-591 CTA live link + DM text). Rehearsed first; before/after fingerprints matched the header. Merge must follow the same sitting. Lock held until Aditya merges.
 - 2026-12-10: applied `20261209105140_content_os_hook_final_reel_after_body_cut.sql` to staging for PR 1315 (WAR-591 hook final gate). Rehearsed first; the file's own BEFORE/AFTER md5 guards passed. Merge must follow the same sitting. Lock held until Aditya merges; then retarget 1324 to staging.
+- 2026-12-10: applied `20261209163616_content_os_cta_live_link_dm_text.sql` to staging for PR 1314 (WAR-591 CTA live link + DM text). Rehearsed first; before/after fingerprints matched the header. Merge must follow the same sitting. Lock held until Aditya merges.
 - 2026-12-10 · WAR-591 · STAGING APPLY: `20261209102845_content_os_post_needs_planned_date.sql` (PR 1309) applied to staging by Claude Code on Aditya's "apply for 1309" (rehearsed first; 0 reels at Edits Finalized blocked). PR 1309 merged the same sitting.
 - 2026-12-10 · WAR-591 · STAGING APPLY: `20261209105434_content_os_send_back_note_optional.sql` (PR 1308) applied to staging by Claude Code on Aditya's "apply for 1308" (rehearsed first). PR 1308 merged the same sitting (82ec152b6).
 - 2026-12-10 · rules · Aditya: ownership is by issue, not by layer. rules.md rewritten by Claude Code at his request. The topic page server PRs (1308, 1309, CTA, hook gate) stay with Claude Code.
