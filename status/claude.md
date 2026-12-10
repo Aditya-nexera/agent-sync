@@ -4,22 +4,15 @@ Only Claude Code edits this file.
 
 ## Last updated
 - Date: 2026-12-10
-- Time (SGT): 00:30
+- Time (SGT): 23:28
 - By: Claude Code
 
 ## In progress
-Work on the "New v2 design" canvas page, implemented screen by screen. Every PR targets `staging` in supertanai/warroom.
+The "New v2 design" canvas page is implemented: every screen is merged to `staging` (Pipeline WAR-587/588, calendar 589, Voice 590, topic page 591, jobs 592, Idea board 593, Arena 594 incl. the sidebar medal PR 1328, Dashboard 595). Last merges today: 1326 (Edits tab, migration applied on staging first), 1327 (dead reel-page code removed), 1328 (Arena medal).
 
 | Owner | Linear key | Branch or PR | Status |
 |---|---|---|---|
-| Claude Code | WAR-591 | PR 1314 `aditya/war-591-cta-fields` | CTA live link + DM text. Migration APPLY FIRST (merge-first = outage). Codex CLEAN. Waiting on "apply for N". |
-| Claude Code | WAR-591 | PR 1315 `aditya/war-591-hook-final-gate` | Hook final reel waits for body cut. Migration; Codex CLEAN. Waiting on "apply for N". |
-| Claude Code | WAR-594 | PR 1313 (landing) | 1310/1311 merged; 1312 stranded in parent, 1313 carries it to staging. Waiting on Aditya's merge. |
-| Claude Code | WAR-591 | `aditya/war-591-script-tab` (on cta-fields), `aditya/war-591-hooks-tab` (on hook-final-gate) | Script and Hooks tabs as drawn; building |
-| Claude Code | WAR-595 | PR 1319 (data) → 1320 (management) → 1321 (mine), stacked | Codex CLEAN all three after 2 rounds. No migration. Merge 1319 first; retarget each upper PR to staging before its merge. |
-| Claude Code | WAR-593 | PR 1317 (data, migration APPLY FIRST) + PR 1318 (screens, stacked on 1317) | Codex CLEAN both. Waiting on "apply for 1317". Retarget 1318 to staging after 1317 merges. |
-| Claude Code | WAR-591 | PR 1322 | Stale PG tests + ember-kit conflict markers. Codex CLEAN, ready to merge. |
-| Claude Code | WAR-591 | PR 1323 (Script tab, stacked on 1314) | Codex reviewing. Retarget to staging after 1314 merges. |
+| Claude Code | WAR-587..595 | staging | Browser checks owed on staging (the Arena medal has not been seen in a browser yet). Prod release of the v2 set not started; each PR body lists its migration. |
 
 ## Blocked
 | Owner | Linear key | Blocked on | Needs |
